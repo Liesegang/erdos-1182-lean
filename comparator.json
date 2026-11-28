@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos1182.erdos_1182.parts.i",
+    "Erdos1182.erdos_1182.parts.ii",
+    "Erdos1182.erdos_1182.parts.iii",
+    "Erdos1182.erdos_1182.variants.ramsey_ge",
+    "Erdos1182.erdos_1182.variants.chvatal",
+    "Erdos1182.erdos_1182.variants.F_ge_pred",
+    "Erdos1182.erdos_1182.variants.f_lower",
+    "Erdos1182.erdos_1182.variants.f_upper"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": true
+}
